@@ -1,0 +1,114 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/kavya9415/secure-chat-chain/contracts/Example.sol": {
+      "lastModificationDate": 1765261357018,
+      "contentHash": "bcc7a008652ee9d8bc7185ea210adc84",
+      "sourceName": "contracts/Example.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "Example"
+      ]
+    },
+    "/Users/kavya9415/secure-chat-chain/contracts/IdentityPrefs.sol": {
+      "lastModificationDate": 1765264589902,
+      "contentHash": "6312820f0dc76bc178de95a0570de2c0",
+      "sourceName": "contracts/IdentityPrefs.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "IdentityPrefs"
+      ]
+    },
+    "/Users/kavya9415/secure-chat-chain/contracts/CommunityPosts.sol": {
+      "lastModificationDate": 1765265094611,
+      "contentHash": "fe39f73f45b4e8cd27be550bc054cf24",
+      "sourceName": "contracts/CommunityPosts.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "CommunityPosts",
+        "ISemaphoreVerifier"
+      ]
+    }
+  }
+}

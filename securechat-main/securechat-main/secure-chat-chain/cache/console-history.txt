@@ -1,0 +1,19 @@
+.exit
+await prefs.getPrefs(deployer.address);
+const [deployer] = await ethers.getSigners();
+);
+  "0x61f7a766b6860ae0831866fb9522b840c6cbf7af"
+  "IdentityPrefs",
+const prefs = await ethers.getContractAt(
+.exit
+);
+  "0x61f7a766b6860ae0831866fb9522b840c6cbf7af"
+  "IdentityPrefs",
+const prefs = await ethers.getContractAt(
+await prefs.getPrefs("0x39a085c4bF0b984Bc54bA4D822EA33d33c2cA330")
+await prefs.getPrefs(deployer.address)
+deployer.address
+const [deployer] = await ethers.getSigners();
+await prefs.getPrefs("0x399a6F349A0Fa44e71E589D938EBC9B083566Ca2")
+const posts = await ethers.getContractAt("CommunityPosts", "0x7bDAeE0646bA1A6EAcFd3d953b22b97e2820ea2");
+const prefs = await ethers.getContractAt("IdentityPrefs", "0x9d5b9cCa6b40B9BfBbC31dA6bD224E3E3bC33484");
